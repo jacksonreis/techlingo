@@ -1,7 +1,10 @@
 import type { Metadata, Viewport } from "next";
 import "@fontsource-variable/urbanist";
 import "@fontsource-variable/jetbrains-mono";
+import "@fontsource/averia-serif-libre/400.css";
+import "@fontsource/averia-serif-libre/700.css";
 import "./globals.css";
+
 
 export const metadata: Metadata = {
   title: "Techlingo — tecnologia em 5 minutos por dia",
