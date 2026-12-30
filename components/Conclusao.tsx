@@ -59,7 +59,7 @@ export default function Conclusao({
           <Cadastro aoEntrar={() => { setLogado(true); setCadastro(false); }} />
         ) : (
           <button className="botao" onClick={() => setCadastro(true)}>
-            Crie sua conta gratuita para salvar seu progresso e manter sua ofensiva
+            Crie sua conta gratuita para salvar seu progresso
           </button>
         ))}
       {logado && <p role="status">Progresso salvo na sua conta.</p>}
