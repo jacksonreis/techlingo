@@ -57,7 +57,7 @@ function Painel({ p }: { p: Progresso }) {
         <span className={s.pilula} title="Vidas de hoje">❤️ {p.vidas_atuais}</span>
       </header>
 
-      <h2>Seu estudo</h2>
+      <h2>Olá, Jackson. <br /> Aprenda algo novo hoje</h2>
       <div className={s.dupla}>
         <Link href={destino} prefetch={false} className={s.card}>
           <span className={s.titulo}>

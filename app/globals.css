@@ -20,7 +20,7 @@ body {
   font-size: 17px;
   line-height: 1.45;
 }
-h1, h2, h3, h4, h5, h6 { font-weight: 700; letter-spacing: -7%; }
+h1, h2, h3, h4, h5, h6 { font-weight: 700; letter-spacing: -7%; line-height: 31px;}
 p { font-weight: 400; letter-spacing: -5%; }
 span {
   letter-spacing: -5%;
